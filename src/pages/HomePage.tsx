@@ -72,7 +72,7 @@ function handleAddToCart(product:product):void{
       <title>ecommerce </title>
       <div className="header">
         <div className="left-section ">
-          <a href="/" className="header-link">
+          <a href="/" className="header-name">
             On Shop
           </a>
         </div>
