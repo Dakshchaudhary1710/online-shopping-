@@ -71,9 +71,8 @@ function handleAddToCart(product:product):void{
     <>
       <title>ecommerce </title>
       <div className="header">
-        <div className="left-section">
+        <div className="left-section ">
           <a href="/" className="header-link">
-            <img className="logo" src="images/logo-white.png" />
             On Shop
           </a>
         </div>
