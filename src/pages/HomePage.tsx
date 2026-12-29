@@ -22,11 +22,13 @@ export interface cartItem{
 
 function AddToCart({product ,onAddToCart}:AddToCartProps){
   const[text,setText]=React.useState<string>("add to cart");
+  const[color,setColor]=React.useState('white');
   return (
     <button
        className="add-to-cart-button button-primary"
        onClick={()=>{
         setText("Added");
+          setColor("blue");
         onAddToCart(product);
        
        }}
